@@ -1,0 +1,27 @@
+{
+  "scale_version": "1.0",
+  "bundle_id": "bundle_p2_makemake_mk2_v4",
+  "candidate_id": "W27-MAKEMAKE-MK2-G395H-MULTIEPOCH-001",
+  "target_system": "(136472) Makemake + S/2015 (136472) 1 (MK2)",
+  "classification": "A \u00b7 E2 \u00b7 [PHYS]",
+  "class": "A",
+  "evidence": "E2",
+  "domain": "PHYS",
+  "status": "CERTIFIED_TWO_EPOCH_MAKEMAKE_MK2_G395H_SPECTRAL_DISTINCTION",
+  "machine_revision": 4,
+  "data_acquisition_revision": 2,
+  "published_or_pushed": false,
+  "n_gates_passed": 8,
+  "n_gates_total": 8,
+  "gates": {
+    "G1_two_epoch_nrs1_broadband_and_8of8_positive": true,
+    "G2_astrometric_lock_and_orbit_ellipse": true,
+    "G3_methane_band_contrast_jump_and_excess": true,
+    "G4_methane_gas_exclusion_and_sky_reversal": true,
+    "G5_psf_calspec_lopo_and_156_stellar_nulls": true,
+    "G6_native_injections_throughput_and_spectral_bias": true,
+    "G7_independent_s3d_moffat_and_split_consistency": true,
+    "G8_gate_v0_receipts_and_honest_restraint": true
+  },
+  "honest_claim_scope": "Two-epoch spatially resolved JWST NIRSpec IFU G395H (2.90-4.00 um) recovery of MK2 across Feb 2026 (obs 003) and Jun 2026 (obs 013; 126.50 d, 204.7 deg roll) with matched-weight continuum excess inside Makemake's 3.18-3.58 um methane band, invariant to 3.24-3.40 um exclusion and shared-sky reversal. No MK2 methane-gas detection, no NRS2 detection, and no outer-companion completeness or diameter upper limit are claimed; composition, albedo, and priority remain provisional."
+}

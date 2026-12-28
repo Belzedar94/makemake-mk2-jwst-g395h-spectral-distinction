@@ -1,0 +1,7 @@
+detector,interval_label,feb_003_nJy,jun_013_nJy,combined_nJy,combined_unc_nJy,error_definition,ctrl11_mean_nJy,ctrl11_sd_nJy,ctrl11_max_pos_nJy,makemake_uJy,primary_estimator,n_exposures,n_pos_exposures
+nrs1,2.90-3.18_um,55.40,122.72,89.20,13.97,quadrature_sensitivity_envelope,0.81,12.00,20.43,27.766,matched_ivw,8,8
+nrs1,3.18-3.58_um_ch4,135.22,175.96,154.66,20.58,quadrature_sensitivity_envelope,-1.19,19.73,28.77,7.149,matched_ivw,8,8
+nrs1,3.58-4.00_um,128.92,218.44,172.53,23.93,quadrature_sensitivity_envelope,10.60,21.97,46.71,19.956,matched_ivw,8,8
+nrs1,2.90-4.00_um_bb,112.43,174.42,142.61,14.67,quadrature_sensitivity_envelope,3.06,13.83,26.88,16.680,matched_ivw,8,8
+nrs1,3.18-3.58_excl_3.24-3.40_um,142.41,188.68,164.35,23.11,quadrature_sensitivity_envelope,-1.13,22.84,35.75,7.803,matched_ivw,8,8
+nrs2,4.22-5.20_um_inconclusive,56.65,335.94,164.49,162.30,ctrl11_sd_only,35.89,162.30,242.79,49.090,two_visit_arithmetic_mean,8,6

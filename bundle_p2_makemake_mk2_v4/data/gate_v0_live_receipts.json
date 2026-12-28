@@ -1,0 +1,248 @@
+{
+  "schema_version": 2,
+  "audit_utc": "2026-12-28T14:29:09Z",
+  "target": "(136472) Makemake + S/2015 (136472) 1 (MK2)",
+  "candidate_id": "W27-MAKEMAKE-MK2-G395H-MULTIEPOCH-001",
+  "n_live_queries": 22,
+  "n_http_200": 22,
+  "prior_two_epoch_jwst_g395h_mk2_spectral_distinction_found": false,
+  "open_prs_summary": "No competing MK2 spectroscopy result in reviewed open SkyDex PRs (display-only edits in PR #4627 on makemake-methane-recurrence and PR #4628 on makemake-mk2-orbit noted).",
+  "known_prior_art_credited": [
+    "JWST Cycle 4 DD Program 9453 (PI: Dr. Silvia Protopapa, SwRI; Co-PI: Dr. Ian Wong, STScI; Co-Is: Emmanuel Lellouch, Dr. Aurelie Guilbert-Lepoutre): public Feb and Jun 2026 G395H/F290LP IFU observations.",
+    "JWST Calibration Programs 4498, 6606, and 7615: public P330E G395H/F290LP IFU flux-standard observations calibrated against STScI CALSPEC p330e_stiswfcnic_008.fits.",
+    "Parker et al. (2016, ApJL 825, L9, DOI: 10.3847/2041-8205/825/1/L9): HST WFC3/UVIS discovery of S/2015 (136472) 1 (MK2).",
+    "Brown & Butler (2018, AJ 156, 164, DOI: 10.3847/1538-3881/aad9f2): comparative ALMA thermal study of Vanth and Dysnomia (cited for context only; does not measure MK2).",
+    "Emery et al. (2024, Icarus, DOI: 10.1016/j.icarus.2024.116017): comparative JWST spectroscopy of Sedna, Gonggong, and Quaoar.",
+    "Bamberger (2025, revised 2026, arXiv:2509.05880v3): preliminary HST orbit for MK2 through 2019.",
+    "Protopapa et al. (2025, ApJL, DOI: 10.3847/2041-8213/adfe63, arXiv:2509.06772): 2023 JWST detection of hydrocarbon ices and methane gas on Makemake primary (no spatially separated MK2 spectrum).",
+    "HST Program 18006 dataset (Proudfoot, DOI: 10.17909/j49g-w384): 2025-2026 HST observations supporting the refined MK2 orbit.",
+    "Haden Wasserbaech (2026-12-23, SkyDex https://skydex.org/makemake-moon-mass.md): Gaia DR4 reflex astrometry mass estimate for MK2 (distinct work from Zenodo 25647333).",
+    "Gary Aryg (2026-12-26, Zenodo 10.5281/zenodo.25647333): Masses of Dysnomia and of Makemake's Satellite from Gaia DR4 Reflex Astrometry (preprint, code and data, including JWST visit position predictions without a measured MK2 spectrum; distinct work from SkyDex makemake-moon-mass).",
+    "Wentao Li (2026-12-25, SkyDex https://skydex.org/makemake-mk2-orbit.md): 18.04318-day HST circular orbital covariance used as fixed prior here, explicitly noting that seven drizzled Webb cubes left MK2 inconclusive.",
+    "Wentao Li (2026-12-25, SkyDex https://skydex.org/makemake-methane-recurrence.md and follow-up makemake-sky-test.md): Makemake primary methane recurrence and identification of the June 3.313 um shared-sky artifact near MK2."
+  ],
+  "search_limitations": [
+    "NASA ADS requires an authenticated API token and SIMBAD/several third-party web shells (Hence, Sciscape, First Light) were unavailable or returned non-exhaustive results; unavailable routes and public web shells carry no negative evidentiary weight.",
+    "HTTP 200 status counts document query completion only and cannot prove global literature absence; unindexed conference abstracts, exhaustive full-text searches of all recent papers, and private manuscripts (including analyses by the PID 9453 science team) remain outside public index scope.",
+    "Publication priority remains provisional; no priority lock or discovery of MK2, its orbit, or Makemake primary methane is claimed."
+  ],
+  "queries": [
+    {
+      "id": "arxiv_makemake_mk2",
+      "source": "arXiv API",
+      "url": "https://export.arxiv.org/api/query?search_query=all:Makemake+AND+(all:MK2+OR+all:%22S/2015%22+OR+all:satellite+OR+all:moon)&max_results=30",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:10Z",
+      "response_bytes": 18292,
+      "response_sha256": "8b7e7b4e77cf94dc889edd1b2a860c259043ca66169eea9e954ace796a3021e7"
+    },
+    {
+      "id": "arxiv_makemake_jwst",
+      "source": "arXiv API",
+      "url": "https://export.arxiv.org/api/query?search_query=all:Makemake+AND+(all:JWST+OR+all:NIRSpec+OR+all:G395H)&max_results=30",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:11Z",
+      "response_bytes": 27064,
+      "response_sha256": "d1bbd232e60ff34396bc9299b280aa5e9a9c15b1be8d07f3710fd98f51bb7d56"
+    },
+    {
+      "id": "arxiv_bamberger_2025",
+      "source": "arXiv API",
+      "url": "https://export.arxiv.org/api/query?id_list=2509.05880",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:11Z",
+      "response_bytes": 1955,
+      "response_sha256": "fa8f57fcb2f8ead54abb7048052788f35a75d9760ab64b588868f1e7a1d70463"
+    },
+    {
+      "id": "arxiv_protopapa_2025",
+      "source": "arXiv API",
+      "url": "https://export.arxiv.org/api/query?id_list=2509.06772",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:11Z",
+      "response_bytes": 4528,
+      "response_sha256": "ed96aa5e2360f29e55c9016f4026fd902ac544f7900b6073fe2fe0706758720b"
+    },
+    {
+      "id": "crossref_makemake_mk2",
+      "source": "Crossref API",
+      "url": "https://api.crossref.org/works?query=Makemake+MK2+JWST+NIRSpec&rows=20",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:17Z",
+      "response_bytes": 86701,
+      "response_sha256": "8ce84d31f3c069d64c1cb5e05c76feec3ba9748a7e6bd2694f5afb58ac0a3944"
+    },
+    {
+      "id": "crossref_parker_2016",
+      "source": "Crossref DOI",
+      "url": "https://api.crossref.org/works/10.3847/2041-8205/825/1/L9",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:18Z",
+      "response_bytes": 10558,
+      "response_sha256": "0e23703570dc5408ea63261070b1eab438737c8dbb76349235361f070242c09f",
+      "title": "DISCOVERY OF A MAKEMAKEAN MOON"
+    },
+    {
+      "id": "crossref_protopapa_2025",
+      "source": "Crossref DOI",
+      "url": "https://api.crossref.org/works/10.3847/2041-8213/adfe63",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:18Z",
+      "response_bytes": 23760,
+      "response_sha256": "a601e6311789f97d5afa7958fa6e4f0ff029daaa5b36f631aa09fe06466c07e7",
+      "title": "JWST Detection of Hydrocarbon Ices and Methane Gas on Makemake"
+    },
+    {
+      "id": "crossref_brown_butler_2018",
+      "source": "Crossref DOI",
+      "url": "https://api.crossref.org/works/10.3847/1538-3881/aad9f2",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:18Z",
+      "response_bytes": 11426,
+      "response_sha256": "b26b7b2d59077157ddc3157a2683ca0aed825a533d56d0addf624f8ed27beef4",
+      "title": "Medium-sized Satellites of Large Kuiper Belt Objects"
+    },
+    {
+      "id": "crossref_emery_2024",
+      "source": "Crossref DOI",
+      "url": "https://api.crossref.org/works/10.1016/j.icarus.2024.116017",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:19Z",
+      "response_bytes": 38514,
+      "response_sha256": "7655f909c83824bea76088cf1f61bd71c3b94f5568dacae467e2a90e0f2279b8",
+      "title": "A tale of 3 dwarf planets: Ices and organics on Sedna, Gonggong, and Quaoar from JWST spectroscopy"
+    },
+    {
+      "id": "zenodo_makemake_mk2",
+      "source": "Zenodo API",
+      "url": "https://zenodo.org/api/records?q=Makemake+MK2&size=25",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:27:20Z",
+      "response_bytes": 175924,
+      "response_sha256": "d2d6a4849ecbcbad048f18e032eef70e498f7251662ca78e16ca384ebf78d665"
+    },
+    {
+      "id": "zenodo_makemake_jwst",
+      "source": "Zenodo API",
+      "url": "https://zenodo.org/api/records?q=Makemake+JWST&size=25",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:28:35Z",
+      "response_bytes": 177761,
+      "response_sha256": "a7f5c16e127258deaf2e6ed29c692a736db208040936b5a6ff1e5a5183b6c7c7"
+    },
+    {
+      "id": "zenodo_25647333",
+      "source": "Zenodo Record",
+      "url": "https://zenodo.org/api/records/25647333",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:28:35Z",
+      "response_bytes": 7236,
+      "response_sha256": "cc4251b21be5cfc7ed96f48165c2de47d95a2e29ffead1e278acde450be30f5b",
+      "title": "Masses of Dysnomia and of Makemake's Satellite from Gaia DR4 Reflex Astrometry (preprint, code and data)"
+    },
+    {
+      "id": "datacite_makemake_mk2",
+      "source": "DataCite API",
+      "url": "https://api.datacite.org/dois?query=Makemake+MK2&page[size]=25",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:02Z",
+      "response_bytes": 6016,
+      "response_sha256": "bd86e77795360f3844c757f3d53ab18a9ff717ed2e61b9ca6c8df9d0cb44f364"
+    },
+    {
+      "id": "openalex_makemake_mk2",
+      "source": "OpenAlex API",
+      "url": "https://api.openalex.org/works?search=Makemake+MK2+JWST&per-page=20",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:03Z",
+      "response_bytes": 59818,
+      "response_sha256": "33ef242eaffed2525fd6e8676fd44073afbe7d0a88b722538dc597342e9e99cc"
+    },
+    {
+      "id": "skydex_llms_txt",
+      "source": "SkyDex Index",
+      "url": "https://skydex.org/llms.txt",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:06Z",
+      "response_bytes": 1041857,
+      "response_sha256": "00c2e6f5cb16ceb3f7840829ed82cf08cf2a9d11fafa71d59ffd84c5e1de417b",
+      "total_lines": 3165,
+      "makemake_entries_count": 3
+    },
+    {
+      "id": "skydex_makemake_mk2_orbit",
+      "source": "SkyDex Finding",
+      "url": "https://skydex.org/makemake-mk2-orbit.md",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:06Z",
+      "response_bytes": 13836,
+      "response_sha256": "db164c292b681cf6410309ed4c580c75ec3d4182877ffd7933aa3b411c00fa0e"
+    },
+    {
+      "id": "skydex_makemake_methane",
+      "source": "SkyDex Finding",
+      "url": "https://skydex.org/makemake-methane-recurrence.md",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:07Z",
+      "response_bytes": 39577,
+      "response_sha256": "815db0be2b3877dc5fb524e3eee6c79aee752b78eedd087f2422285d16aedd58"
+    },
+    {
+      "id": "skydex_makemake_sky_test",
+      "source": "SkyDex Followup",
+      "url": "https://skydex.org/makemake-methane-recurrence/followups/makemake-sky-test.md",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:07Z",
+      "response_bytes": 10399,
+      "response_sha256": "2dac3cb719241289935c2c75ee510d66fb184d7b55a093d6fe75a0905c6deac0"
+    },
+    {
+      "id": "skydex_makemake_moon_mass",
+      "source": "SkyDex Finding",
+      "url": "https://skydex.org/makemake-moon-mass.md",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:07Z",
+      "response_bytes": 10474,
+      "response_sha256": "5eabb2639a9d16803ed4c66576662cdeceb281135c167514a7645ae92e3c8d07"
+    },
+    {
+      "id": "skydex_open_prs",
+      "source": "GitHub SkyDex PRs",
+      "url": "https://api.github.com/repos/macrogrants/skydex/pulls?state=open&per_page=100",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:08Z",
+      "response_bytes": 178161,
+      "response_sha256": "cea1a05b55fd05c948c74120b1cbcd3f48a40ac5f8dcd4fe1ac7d254e10f658d",
+      "n_open_prs": 11,
+      "reviewed_makemake_display_prs": [
+        {
+          "number": 4628,
+          "title": "Give 66 entries cleaner top images and graphs (2 of 9)"
+        },
+        {
+          "number": 4627,
+          "title": "Give 66 entries cleaner top images and graphs (1 of 9)"
+        }
+      ],
+      "competing_mk2_spectroscopy_in_open_prs": false
+    },
+    {
+      "id": "stsci_pid9453_pdf",
+      "source": "STScI PID 9453 PDF",
+      "url": "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/9453/",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:08Z",
+      "response_bytes": 46853,
+      "response_sha256": "bf738a73cc5a40188a31d11c7516bcd9a64548bff9c5050b496596c2b9108bc5"
+    },
+    {
+      "id": "jpl_sbdb_makemake",
+      "source": "NASA JPL SBDB",
+      "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=136472",
+      "http_status": 200,
+      "retrieval_utc": "2026-12-28T14:29:09Z",
+      "response_bytes": 2011,
+      "response_sha256": "526eba46f5a9805a2781f85d5605463ea318b50735ede719b158cae4fb587278"
+    }
+  ]
+}
